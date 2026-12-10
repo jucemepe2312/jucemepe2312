@@ -3,11 +3,9 @@
 Programador de sistemas autodidacta. Construyo herramientas de bajo nivel en C puro, sin dependencias innecesarias.
  
 Trabajo con `fork`, `pipe`, `read`, `write`, `open`, `/proc` y `/sys`. Prefiero entender la llamada al sistema antes que envolverla en una abstracción.
-
-```md
-[![My Skills](https://skillicons.dev/icons?i=c, bash, github, git, linux, nvim, raspberrypi, vscodium)](https://skillicons.dev)
-``
-
+ 
+[![Skills](https://skillicons.dev/icons?i=c,bash,lua,html,css,git,github,linux,arch)](https://skillicons.dev)
+ 
 ## Principios
  
 - Software libre, privacidad y cero telemetría.
@@ -50,4 +48,4 @@ Repositorio: [jucemepe2312/ATOMO](https://github.com/jucemepe2312/ATOMO) · Siti
 ## Entorno
  
 Manjaro Linux, Hyprland, Serpantinum (shell Material You), Nunito como fuente del sistema, Floorp, VSCodium y Quark.
- 
+
