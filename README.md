@@ -4,7 +4,7 @@ Programador de sistemas autodidacta. Construyo herramientas de bajo nivel en C p
  
 Trabajo con `fork`, `pipe`, `read`, `write`, `open`, `/proc` y `/sys`. Prefiero entender la llamada al sistema antes que envolverla en una abstracción.
  
-[![Skills](https://skillicons.dev/icons?i=c,bash,lua,html,css,git,github,linux,arch)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=c,bash,git,github,linux,gtk,raspberrypi,vim,vscodium,)](https://skillicons.dev)
  
 ## Principios
  
